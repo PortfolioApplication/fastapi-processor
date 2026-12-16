@@ -63,3 +63,7 @@ test_*.py
 .coverage
 .coverage.*
 htmlcov/
+
+# Seed scripts
+seeds/
+seed/
